@@ -1,0 +1,8 @@
+CREATE DATABASE sensor;
+USE sensor;
+
+CREATE TABLE velocidade(
+	id INT(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    velocidade FLOAT NOT NULL,
+    data_hora timestamp DEFAULT CURRENT_TIMESTAMP
+);
